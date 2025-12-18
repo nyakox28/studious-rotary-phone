@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miscellaneous - メモアプリ</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Miscellaneous</h1>
+            <div class="limit-info">
+                <span id="daily-limit">本日の残り: <strong id="remaining-count">5</strong>/5枚</span>
+            </div>
+        </header>
+
+        <!-- タブナビゲーション -->
+        <nav class="tabs">
+            <button class="tab-button active" data-tab="home">ホーム</button>
+            <button class="tab-button" data-tab="create">作成</button>
+        </nav>
+
+        <!-- ホームタブ -->
+        <div id="home-tab" class="tab-content active">
+            <div class="memos-list" id="memos-list">
+                <!-- メモ一覧がここに表示される -->
+            </div>
+        </div>
+
+        <!-- 作成タブ -->
+        <div id="create-tab" class="tab-content">
+            <div class="paper">
+                <div class="paper-content">
+                    <div class="field">
+                        <label for="title">Title:</label>
+                        <input type="text" id="title" class="title-input" placeholder="タイトルを入力">
+                    </div>
+                    <div class="field">
+                        <label for="contents">Contents:</label>
+                        <div class="editor-toolbar">
+                            <button id="bold-btn" class="toolbar-btn" title="太字">
+                                <strong>B</strong>
+                            </button>
+                        </div>
+                        <div id="contents" class="contents-input" contenteditable="true" data-placeholder="本文を入力してください..."></div>
+                    </div>
+                </div>
+            </div>
+            <div class="actions">
+                <button id="save-btn" class="btn btn-primary">保存</button>
+                <button id="clear-btn" class="btn btn-secondary">クリア</button>
+            </div>
+            <div id="message" class="message"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
